@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "title": "The Pragmatic Programmer",
+    "author": "David Thomas",
+    "isRead": false
+  },
+  {
+    "id": 2,
+    "title": "Clean Code",
+    "author": "Robert Martin",
+    "isRead": true
+  },
+  {
+    "id": 3,
+    "title": "You Don't Know JS",
+    "author": "Kyle Simpson",
+    "isRead": false
+  }
+]
